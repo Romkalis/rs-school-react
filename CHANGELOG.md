@@ -4,3 +4,15 @@
 
 - **Router:** React Router, data mode. Alts: declarative mode, TanStack Router. I decided to use Data mode because we have to use our query address string, so, it's my best choice, though we have one true source, and data fetching will start in data mode by router/
 - **Mock data for test:** I decided to use MSW lib, because i will do that task mostly offline, and i want to use mock data and for markup, for test, for everything. (I thioght abot json-server & vi.mock, but it should be in it's personal server, and it's harder, also, it chanded API address. vi.mock works only in tests, but i want to use mocks for tests and for app too)
+
+## 2026-12-19
+
+- **added MSW** (Mock Service Worker lib\server), and setup for service, in tests.
+- **added mock data** (generated with AI), with characters, avatars, types.
+- **added API typing** for mack data and real API.
+- **added cross**: mock data for tests (using mock data always), real data for app(with postfix :mock - width mock data, without - data from server ).
+
+## 2026-12-19
+
+- **URL schema:** I chose to store page & search in query, because the same data is saved in one place (character - it's a resource, we need its details in Outlet, so it's in the path). On the other hand, page and search are filtering options. If I decided to use search data in query and pages in path, I'd have to change both when we try to find something. Alts: page in path + search in query; everything in query (?details=5) - no nested route for Outlet.
+  d
