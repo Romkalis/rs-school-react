@@ -1,4 +1,5 @@
 import { createBrowserRouter } from 'react-router';
+import { charactersLoader } from './loaders.ts';
 import RootLayout from '../layouts/RootLayout';
 import CharactersPage from '../components/CharactersPage';
 import CharacterStats from '../components/CharacterStats';
@@ -12,6 +13,7 @@ export const routes = [
     children: [
       {
         element: <CharactersPage />,
+        loader: charactersLoader,
         children: [
           { index: true, element: <h2>Select a Character</h2> },
           { path: 'character/:id', element: <CharacterStats /> },
