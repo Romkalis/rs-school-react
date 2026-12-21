@@ -1,6 +1,5 @@
+import { API_BASE } from '../api/apiData';
 import type { ApiCharacter, CharacterStatus } from '../types/api.types';
-
-export const API_BASE = 'https://rickandmortyapi.com/api';
 
 export const MOCK_PAGE_SIZE = 3;
 
@@ -47,3 +46,4 @@ export const mockCharacters: ApiCharacter[] = [
   makeCharacter(6, 'Birdperson', 'Dead', 'Bird-Person', '#c05621'),
   makeCharacter(7, 'Mr. Meeseeks', 'Alive', 'Humanoid', '#3182ce'),
 ];
+export { API_BASE };

@@ -15,4 +15,4 @@
 ## 2026-12-19
 
 - **URL schema:** I chose to store page & search in query, because the same data is saved in one place (character - it's a resource, we need its details in Outlet, so it's in the path). On the other hand, page and search are filtering options. If I decided to use search data in query and pages in path, I'd have to change both when we try to find something. Alts: page in path + search in query; everything in query (?details=5) - no nested route for Outlet.
-  d
+- **fetch character functions added** I decedied not divide errors at the moment through custmos ErrorsClass, i chose use a status code in start of the error message, and i can use it to catch 400 or 500 errors.
