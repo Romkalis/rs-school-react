@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:mock": "VITE_MOCKS=true vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "lint": "oxlint",
@@ -57,6 +58,11 @@
       "GEMINI.md",
       ".github/copilot-instructions.md",
       ".cursor/rules/coaching.mdc"
+    ]
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
     ]
   }
 }

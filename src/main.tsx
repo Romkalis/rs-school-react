@@ -16,10 +16,25 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.tsx';
 
+// Mocks run only in `pnpm dev:mock`. The dynamic import inside the DEV check lets
+// `vite build` drop MSW and the mocks from the production bundle entirely.
+const enableMocking = async (): Promise<void> => {
+  if (!import.meta.env.DEV || import.meta.env.VITE_MOCKS !== 'true') {
+    return;
+  }
+  const { worker } = await import('./mocks/browser.ts');
+  await worker.start({
+    serviceWorker: { url: `${import.meta.env.BASE_URL}mockServiceWorker.js` },
+    onUnhandledFrame: 'bypass',
+  });
+};
+
 const rootElement = document.querySelector('#root');
 if (!rootElement) {
   throw new Error('Root element #root was not found in index.html');
 }
+
+await enableMocking();
 
 createRoot(rootElement).render(
   <StrictMode>

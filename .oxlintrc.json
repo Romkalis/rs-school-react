@@ -24,6 +24,7 @@
     ".agents",
     ".claude",
     ".codex",
-    ".cursor"
+    ".cursor",
+    "public/mockServiceWorker.js"
   ]
 }
