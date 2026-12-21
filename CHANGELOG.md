@@ -16,3 +16,8 @@
 
 - **URL schema:** I chose to store page & search in query, because the same data is saved in one place (character - it's a resource, we need its details in Outlet, so it's in the path). On the other hand, page and search are filtering options. If I decided to use search data in query and pages in path, I'd have to change both when we try to find something. Alts: page in path + search in query; everything in query (?details=5) - no nested route for Outlet.
 - **fetch character functions added** I decedied not divide errors at the moment through custmos ErrorsClass, i chose use a status code in start of the error message, and i can use it to catch 400 or 500 errors.
+
+## 2026-12-21
+
+- **Data router** - added data router with nested paths: characters list should be visible in the main page, plans: when we click any character - we initialize downloading chars data, after that - shownign in the right aside menu. If something went wrong - error will be shown.
+- **Base Component** - i wrote all initial base components: Header, Footer, main, CharactersPage & CharactersStats
