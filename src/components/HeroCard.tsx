@@ -22,7 +22,7 @@ export default function HeroCard({ hero }: { hero: ApiCharacter }) {
             {hero.gender}
           </p>
         </div>
-        <Link className={s.link} to={String(hero.id)}>
+        <Link className={s.link} to={`character/${String(hero.id)}`}>
           More about hero
           <span aria-hidden="true">→</span>
         </Link>
