@@ -21,3 +21,4 @@
 
 - **Data router** - added data router with nested paths: characters list should be visible in the main page, plans: when we click any character - we initialize downloading chars data, after that - shownign in the right aside menu. If something went wrong - error will be shown.
 - **Base Component** - i wrote all initial base components: Header, Footer, main, CharactersPage & CharactersStats
+- **CSS Modules** - decided to choose modules system instead of based css or styled components - because it's give more art space, and has a great isolation.

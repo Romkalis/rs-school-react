@@ -1,3 +1,7 @@
 export default function CharacterStats() {
-  return <div>CharacterStats</div>;
+  return (
+    <>
+      <h2>character details</h2>
+    </>
+  );
 }
