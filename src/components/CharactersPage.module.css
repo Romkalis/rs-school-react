@@ -1,0 +1,45 @@
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: clamp(18px, 3vw, 32px);
+  align-items: start;
+  width: 100%;
+  max-width: var(--content-width);
+  margin-inline: auto;
+}
+
+.listColumn {
+  min-width: 0;
+}
+
+.title {
+  margin: 0 0 18px;
+  color: var(--ink);
+  font-size: clamp(1.8rem, 5vw, 3.2rem);
+  line-height: 1;
+  text-shadow: 3px 3px 0 var(--accent);
+}
+
+.list {
+  display: grid;
+  gap: clamp(18px, 3vw, 28px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aside {
+  position: sticky;
+  top: 112px;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aside {
+    position: static;
+  }
+}

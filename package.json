@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:mock": "VITE_MOCKS=true vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "lint": "oxlint",
@@ -23,7 +24,8 @@
   },
   "dependencies": {
     "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "react-dom": "^19.3.0",
+    "react-router": "^8.5.5"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
@@ -36,6 +38,7 @@
     "@vitest/coverage-v8": "^5.0.0",
     "husky": "^9.1.7",
     "jsdom": "^30.0.1",
+    "msw": "^3.0.11",
     "oxfmt": "^0.67.0",
     "oxlint": "^1.82.0",
     "typescript": "^7.0.2",
@@ -55,6 +58,11 @@
       "GEMINI.md",
       ".github/copilot-instructions.md",
       ".cursor/rules/coaching.mdc"
+    ]
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
     ]
   }
 }

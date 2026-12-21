@@ -1,0 +1,17 @@
+.main {
+  width: min(100%, var(--content-width));
+  min-height: calc(100vh - 146px);
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+}
+
+.title {
+  margin: 24px 0 0;
+  color: var(--ink);
+  font-size: clamp(2.2rem, 7vw, 5.5rem);
+  line-height: 0.9;
+  text-align: center;
+  text-shadow:
+    3px 3px 0 var(--portal),
+    6px 6px 0 var(--ink);
+}
