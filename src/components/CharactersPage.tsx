@@ -10,8 +10,8 @@ export default function CharactersPage() {
   return (
     <>
       <section className={s.grid}>
-        <div>
-          <h2>Characters List</h2>
+        <div className={s.listColumn}>
+          <h2 className={s.title}>Characters List</h2>
           <ul className={s.list}>
             {characters.map((character) => (
               <li key={character.id}>
@@ -20,10 +20,15 @@ export default function CharactersPage() {
             ))}
           </ul>
         </div>
-        <aside>
+        <aside className={s.aside}>
           <Outlet />
         </aside>
       </section>
+      {/* <ul>
+        {
+          pages.map((page) => <li className='pagination' key={page}></li>)
+        }
+      </ul> */}
     </>
   );
 }

@@ -1,15 +1,20 @@
 import { NavLink } from 'react-router';
+import s from './Header.module.css';
 
 export default function Header() {
   return (
-    <header>
-      <nav>
-        <ul>
+    <header className={s.header}>
+      <nav className={s.nav}>
+        <ul className={s.list}>
           <li>
-            <NavLink to="/">Home</NavLink>
+            <NavLink className={s.link} to="/">
+              Home
+            </NavLink>
           </li>
           <li>
-            <NavLink to="/about">About</NavLink>
+            <NavLink className={s.link} to="/about">
+              About
+            </NavLink>
           </li>
         </ul>
       </nav>

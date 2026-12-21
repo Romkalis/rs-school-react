@@ -1,0 +1,31 @@
+:root {
+  --ink: #17242a;
+  --portal: #9cff35;
+  --portal-dark: #45c323;
+  --paper: #f7f2d6;
+  --accent: #ffcf35;
+  --content-width: 1280px;
+  --page-gutter: clamp(16px, 3.125vw, 40px);
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(156, 255, 53, 0.25), transparent 26%),
+    radial-gradient(circle at 86% 72%, rgba(255, 207, 53, 0.22), transparent 24%), #e7f2dc;
+}
+
+#root {
+  min-height: 100vh;
+}

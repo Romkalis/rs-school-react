@@ -12,16 +12,7 @@ export default function HeroCard({ hero }: { hero: ApiCharacter }) {
       />
       <div className={s.content}>
         <h3>{hero.name}</h3>
-        <div className={s.meta}>
-          <p>
-            <span>Species</span>
-            {hero.species}
-          </p>
-          <p>
-            <span>Gender</span>
-            {hero.gender}
-          </p>
-        </div>
+
         <Link className={s.link} to={`character/${String(hero.id)}`}>
           More about hero
           <span aria-hidden="true">→</span>

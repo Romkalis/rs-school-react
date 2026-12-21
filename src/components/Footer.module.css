@@ -1,0 +1,11 @@
+.footer {
+  width: min(100%, var(--content-width));
+  margin: 32px auto 0;
+  padding: 22px var(--page-gutter);
+  color: #fff;
+  font-weight: 900;
+  text-align: center;
+  background: var(--ink);
+  border-top: 4px solid var(--accent);
+  box-shadow: 0 -7px 0 rgba(23, 36, 42, 0.16);
+}

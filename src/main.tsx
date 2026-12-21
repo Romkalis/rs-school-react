@@ -15,6 +15,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.tsx';
+import './styles/global.css';
 
 // Mocks run only in `pnpm dev:mock`. The dynamic import inside the DEV check lets
 // `vite build` drop MSW and the mocks from the production bundle entirely.
